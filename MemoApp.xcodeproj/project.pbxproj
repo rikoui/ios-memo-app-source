@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000001 /* MemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000002 /* MemoApp.swift */; };
+		AA0000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* Models.swift */; };
+		AA0000000000000000000005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* ContentView.swift */; };
+		AA0000000000000000000007 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000008 /* HomeView.swift */; };
+		AA0000000000000000000009 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000A /* SearchView.swift */; };
+		AA000000000000000000000B /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000C /* NoteEditorView.swift */; };
+		AA000000000000000000000D /* SmartFoldersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000E /* SmartFoldersView.swift */; };
+		AA000000000000000000000F /* VaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000010 /* VaultView.swift */; };
+		AA0000000000000000000011 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000012 /* ProfileView.swift */; };
+		AA0000000000000000000013 /* SearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000014 /* SearchEngine.swift */; };
+		AA0000000000000000000015 /* VaultCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* VaultCrypto.swift */; };
+		AA0000000000000000000017 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000018 /* OCRService.swift */; };
+		AA0000000000000000000019 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001A /* AppServices.swift */; };
+		AA000000000000000000001B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001C /* Theme.swift */; };
+		AA000000000000000000001D /* SearchEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001E /* SearchEngineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000002 /* MemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000004 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA0000000000000000000006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000008 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA000000000000000000000A /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		AA000000000000000000000C /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorView.swift; sourceTree = "<group>"; };
+		AA000000000000000000000E /* SmartFoldersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartFoldersView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000010 /* VaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000012 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000014 /* SearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchEngine.swift; sourceTree = "<group>"; };
+		AA0000000000000000000016 /* VaultCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultCrypto.swift; sourceTree = "<group>"; };
+		AA0000000000000000000018 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		AA000000000000000000001A /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppServices.swift; sourceTree = "<group>"; };
+		AA000000000000000000001C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA000000000000000000001E /* SearchEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchEngineTests.swift; sourceTree = "<group>"; };
+		AA000000000000000000001F /* MemoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000020 /* MemoAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemoAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000027 /* MemoApp */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000002 /* MemoApp.swift */,
+				AA0000000000000000000023 /* Models */,
+				AA0000000000000000000024 /* Views */,
+				AA0000000000000000000025 /* Services */,
+				AA0000000000000000000026 /* Utilities */,
+			);
+			path = MemoApp;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000023 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000004 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000024 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000006 /* ContentView.swift */,
+				AA0000000000000000000008 /* HomeView.swift */,
+				AA000000000000000000000A /* SearchView.swift */,
+				AA000000000000000000000C /* NoteEditorView.swift */,
+				AA000000000000000000000E /* SmartFoldersView.swift */,
+				AA0000000000000000000010 /* VaultView.swift */,
+				AA0000000000000000000012 /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000025 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000014 /* SearchEngine.swift */,
+				AA0000000000000000000016 /* VaultCrypto.swift */,
+				AA0000000000000000000018 /* OCRService.swift */,
+				AA000000000000000000001A /* AppServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000026 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001C /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000028 /* MemoAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001E /* SearchEngineTests.swift */,
+			);
+			path = MemoAppTests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000029 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001F /* MemoApp.app */,
+				AA0000000000000000000020 /* MemoAppTests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		AA000000000000000000002A /*  */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000027 /* MemoApp */,
+				AA0000000000000000000028 /* MemoAppTests */,
+				AA0000000000000000000029 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000000000000000000002B /* MemoApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000002C /* Build configuration list for PBXNativeTarget "MemoApp" */;
+			buildPhases = (
+				AA000000000000000000002D /* Sources */,
+				AA0000000000000000000021 /* Frameworks */,
+				AA000000000000000000002E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MemoApp;
+			productName = MemoApp;
+			productReference = AA000000000000000000001F /* MemoApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA000000000000000000002F /* MemoAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000030 /* Build configuration list for PBXNativeTarget "MemoAppTests" */;
+			buildPhases = (
+				AA0000000000000000000031 /* Sources */,
+				AA0000000000000000000022 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000032 /* PBXTargetDependency */,
+			);
+			name = MemoAppTests;
+			productName = MemoAppTests;
+			productReference = AA0000000000000000000020 /* MemoAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000033 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000000000000000000002B = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					AA000000000000000000002F = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = AA000000000000000000002B;
+					};
+				};
+			};
+			buildConfigurationList = AA0000000000000000000034 /* Build configuration list for PBXProject "MemoApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = AA000000000000000000002A;
+			productRefGroup = AA0000000000000000000029 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000000000000000000002B /* MemoApp */,
+				AA000000000000000000002F /* MemoAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000000000000000000002E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000000000000000000002D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000001 /* MemoApp.swift in Sources */,
+				AA0000000000000000000003 /* Models.swift in Sources */,
+				AA0000000000000000000005 /* ContentView.swift in Sources */,
+				AA0000000000000000000007 /* HomeView.swift in Sources */,
+				AA0000000000000000000009 /* SearchView.swift in Sources */,
+				AA000000000000000000000B /* NoteEditorView.swift in Sources */,
+				AA000000000000000000000D /* SmartFoldersView.swift in Sources */,
+				AA000000000000000000000F /* VaultView.swift in Sources */,
+				AA0000000000000000000011 /* ProfileView.swift in Sources */,
+				AA0000000000000000000013 /* SearchEngine.swift in Sources */,
+				AA0000000000000000000015 /* VaultCrypto.swift in Sources */,
+				AA0000000000000000000017 /* OCRService.swift in Sources */,
+				AA0000000000000000000019 /* AppServices.swift in Sources */,
+				AA000000000000000000001B /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000000000000000001D /* SearchEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA0000000000000000000032 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA000000000000000000002B /* MemoApp */;
+			targetProxy = AA0000000000000000000035 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0000000000000000000035 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000033 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA000000000000000000002B;
+			remoteInfo = MemoApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000036 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000037 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AA0000000000000000000038 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "备忘录";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "使用 Face ID 解锁账号密码保险库";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "选择图片加入记录，并识别图片中的文字以便搜索";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri.memoapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+				ENABLE_PREVIEWS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000039 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "备忘录";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "使用 Face ID 解锁账号密码保险库";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "选择图片加入记录，并识别图片中的文字以便搜索";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri.memoapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AA000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri.memoapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MemoApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MemoApp";
+			};
+			name = Debug;
+		};
+		AA000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri.memoapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MemoApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MemoApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0000000000000000000034 /* Build configuration list for PBXProject "MemoApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000036 /* Debug */,
+				AA0000000000000000000037 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000002C /* Build configuration list for PBXNativeTarget "MemoApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000038 /* Debug */,
+				AA0000000000000000000039 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000030 /* Build configuration list for PBXNativeTarget "MemoAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000003A /* Debug */,
+				AA000000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000033 /* Project object */;
+}

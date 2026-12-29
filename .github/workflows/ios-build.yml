@@ -1,0 +1,43 @@
+name: iOS Build
+
+# Windows / 无 Mac 环境下，推送到 GitHub 后由 macOS runner 编译验证。
+# 这里只做未签名的模拟器构建（build + build-for-testing），
+# 产物不能直接装到真机；真机 / TestFlight / App Store 需要签名，见 README。
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build (iOS Simulator, unsigned)
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: List schemes
+        run: xcodebuild -list -project MemoApp.xcodeproj
+
+      - name: Build app for iOS Simulator (no code signing)
+        run: |
+          xcodebuild build \
+            -project MemoApp.xcodeproj \
+            -scheme MemoApp \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build tests (compile check only)
+        run: |
+          xcodebuild build-for-testing \
+            -project MemoApp.xcodeproj \
+            -scheme MemoApp \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
